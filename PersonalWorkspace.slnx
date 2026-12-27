@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Workspace.API/Workspace.API.csproj" />
+    <Project Path="src/Workspace.BLL/Workspace.BLL.csproj" />
+    <Project Path="src/Workspace.DAL/Workspace.DAL.csproj" />
+    <Project Path="src/Workspace.Entities/Workspace.Entities.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Workspace.Tests/Workspace.Tests.csproj" />
+  </Folder>
+</Solution>

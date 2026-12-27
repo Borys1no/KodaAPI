@@ -1,0 +1,17 @@
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.DAL.deps.json
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.DAL.dll
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.DAL.pdb
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.BLL.dll
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.Entities.dll
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.BLL.pdb
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/bin/Debug/net10.0/Workspace.Entities.pdb
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.csproj.AssemblyReference.cache
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.GeneratedMSBuildEditorConfig.editorconfig
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.AssemblyInfoInputs.cache
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.AssemblyInfo.cs
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.csproj.CoreCompileInputs.cache
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspac.5087B35B.Up2Date
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.dll
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/refint/Workspace.DAL.dll
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/Workspace.DAL.pdb
+/home/boryscereceda/Projects/KodaAPI/src/Workspace.DAL/obj/Debug/net10.0/ref/Workspace.DAL.dll
