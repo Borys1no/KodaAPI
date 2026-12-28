@@ -1,0 +1,18 @@
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# IDE - JetBrains Rider
+.idea/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Operating system
+.DS_Store
+Thumbs.db
