@@ -36,5 +36,20 @@ public class User
 
     }
 
+    public void UpdateName(string newName)
+    {
+        if (string.IsNullOrWhiteSpace(newName))
+        {
+            throw new ArgumentException("El nombre no puede ser nulo, vacio ni contener solo espacios.", nameof(newName));
+        }
+        var normalizedName = newName.Trim();
+        if (Name == normalizedName)
+            return;
+
+        Name = newName.Trim();
+        UpdatedAt = DateTimeOffset.UtcNow;
+
+    }
+
 
 }

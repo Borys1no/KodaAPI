@@ -23,4 +23,63 @@ public class UserTest
 
 
     }
+
+    [Theory]
+    [InlineData("")]
+    [InlineData("   ")]
+    [InlineData(null)]
+    public void Constructor_InvalidName_ThrowsArgumentException(string? name)
+    {
+        //Arrange: prepara los datos
+        const string email = "ana@ejemplo.com";
+        const string passwordHash = "fake-hash-for-testing";
+
+        //Act + Assert: comprueba que el constructor rechaza el nombre
+        var exception = Assert.Throws<ArgumentException>(
+            () => new User(name!, email, passwordHash)
+        );
+        Assert.Equal("name", exception.ParamName);
+
+    }
+
+    [Theory]
+    [InlineData("")]
+    [InlineData("   ")]
+    [InlineData(null)]
+    public void Constructor_InvalidEmail_ThrowsArgumentException(string? email)
+    {
+        // Arrange
+        const string name = "Ana Gomez";
+        const string passwordHash = "fake-hash-for-testing";
+
+
+
+        // Act
+        var exception = Assert.Throws<ArgumentException>(
+            () => new User(name, email!, passwordHash)
+        );
+
+        //Assert
+        Assert.Equal("email", exception.ParamName);
+
+    }
+
+    [Theory]
+    [InlineData("")]
+    [InlineData("   ")]
+    [InlineData(null)]
+
+    public void Constructor_InvalidPasswordHash_ThrowsArgumentException(string? passwordHash)
+    {
+        const string name = "ana Galarza";
+        const string email = "ana@ejemplo.com";
+
+
+        var exception = Assert.Throws<ArgumentException>(
+            () => new User(name, email, passwordHash!)
+        );
+
+        Assert.Equal("passwordHash", exception.ParamName);
+    }
+
 }
